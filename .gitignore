@@ -1,0 +1,63 @@
+# --- Python / Django ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+venv2/
+.venv/
+env/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+backend/db.sqlite3
+backend/logs/
+backend/media/
+
+# Secrets (never commit)
+.env
+backend/.env
+*.pem
+
+# --- Node / Vue (frontend) ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+.npm
+.eslintcache
+*.tsbuildinfo
+
+# --- Testing / coverage ---
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+coverage/
+frontend/coverage/
+
+# --- Editors / OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Misc ---
+*.bak
+.cache/
